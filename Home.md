@@ -35,7 +35,7 @@ O projeto passou por todas as fases do ciclo de desenvolvimento de software.
 
 
 ## Colaboradores:
-- Higor Milani - :link: Linkdin: [Higor Milani](https://www.linkedin.com/in/higor-milani/), :link: GitHub: [Higor-H](https://github.com/Higor-H), Site pessoal: [Portfolio](https://higor-milani.dev/)
+- Higor Milani - :link: Linkdin: [Higor Milani](https://www.linkedin.com/in/higor-milani/), :link: GitHub: @Higor-H, Site pessoal: [Portfolio](https://higor-milani.dev/)
 - Seu Nome Aqui - :link: Linkdin: [](), :link: GitHub: [a]()
 
 

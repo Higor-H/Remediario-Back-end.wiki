@@ -1,11 +1,9 @@
 # CuidaBem WIKI 
-
+![CuidaBem Banner](https://raw.githubusercontent.com/Higor-H/GetFile/4f0a2a6ef586a0e0c6e7577891eeb12f9fca5d54/Files/CuidaBemWiki/Home/CuidaBem.svg) <br>
+<br>
 CuidaBem é um MVP de um app de controle de remédios, focado em ser simples e funcional. O app conta com uma série de funcionalidades para atender a uma ampla gama de usuários. Ele é simples e fácil de usar, permitindo que pessoas idosas consigam utilizá-lo sem muitas dificuldades. Ele permite a criação de perfis internos, assim, uma mãe pode controlar os remédios de seus filhos e os seus próprios. Uma enfermeira pode gerenciar o controle dos remédios dos pacientes em um hospital, entre outras possibilidades que o app oferece, ou até mesmo criar um perfil para seu bixinho de estimação que toma medicação controlada. <br>
 <br>
 O app também possui funcionalidades de mapa, possibilitando visualizar farmácias próximas. Para garantir um maior controle no cadastro de farmácias, apenas um administrador pode cadastrá-las. Essa funcionalidade de mapa abre caminho para futuras parcerias com farmácias e descontos para os usuários do app.
-
-(banner)
-
 
 ### Sobre o Projeto
 O desenvolvimento, documentação e processos faz parte do curso de Ciência da Computação da [Atitus Educação](https://www.atitus.edu.br/), na disciplina de PROJETO DESIGN E ENGENHARIA DE PROCESSOS fazendo parte do Nanodegree de Engenheiro de Dados. <br>
@@ -38,5 +36,3 @@ O projeto passou por todas as fases do ciclo de desenvolvimento de software.
 - Higor Milani - :link: Linkdin: [Higor Milani](https://www.linkedin.com/in/higor-milani/), :link: GitHub: [Higor-H](https://github.com/Higor-H), Site pessoal: [Portfolio](https://higor-milani.dev/)
 - Seu Nome Aqui - :link: Linkdin: [](), :link: GitHub: [a]()
 
-
-(Rodape)

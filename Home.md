@@ -1,4 +1,4 @@
-# CuidaBem WIKI 
+# CuidaBem Backend WIKI 
 ![CuidaBem Banner](https://raw.githubusercontent.com/Higor-H/GetFile/4f0a2a6ef586a0e0c6e7577891eeb12f9fca5d54/Files/CuidaBemWiki/Home/CuidaBem.svg) <br>
 <br>
 CuidaBem é um MVP de um app de controle de remédios, focado em ser simples e funcional. O app conta com uma série de funcionalidades para atender a uma ampla gama de usuários. Ele é simples e fácil de usar, permitindo que pessoas idosas consigam utilizá-lo sem muitas dificuldades. Ele permite a criação de perfis internos, assim, uma mãe pode controlar os remédios de seus filhos e os seus próprios. Uma enfermeira pode gerenciar o controle dos remédios dos pacientes em um hospital, entre outras possibilidades que o app oferece, ou até mesmo criar um perfil para seu bixinho de estimação que toma medicação controlada. <br>
@@ -26,10 +26,9 @@ O projeto passou por todas as fases do ciclo de desenvolvimento de software.
 
 ## Links
 - [Figma Diagramas de Fluxo](https://www.figma.com/board/slmIcb4QtV8mwtDFqx9Cfu/Diagramas-e-fluxo-(Copy)?node-id=0-1&t=1kfWLVqDUPYMiKef-1)
-- [Figma Prototipo]()
+- [Figma Prototipo]() -Shelly arruma aqui
 - [Backend](https://github.com/Higor-H/Remediario-Back-end)
-- [Frontend]()
-- [Testes Automatizados]()
+- [Frontend](https://github.com/Maducdornelles/CuidaBem)
 
 
 ## Colaboradores:

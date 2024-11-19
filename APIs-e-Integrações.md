@@ -1,4 +1,4 @@
-# ** Lista de Endpoints e Exemplos de Uso:**
+**# Lista de Endpoints e Exemplos de Uso:**
 
 ## Registro de Usuário (cURL)
 ### POST http://localhost:8080/auth/register

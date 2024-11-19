@@ -1,4 +1,4 @@
-### Pré-requisitos
+# Pré-requisitos
 Antes de executar o sistema, certifique-se de que os seguintes softwares estejam instalados:
 
 Java JDK 17 ou superior

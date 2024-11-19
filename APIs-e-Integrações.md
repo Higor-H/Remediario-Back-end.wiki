@@ -1,6 +1,6 @@
 ### Lista de Endpoints e Exemplos de Uso:
 
-## Registro de Usuário (cURL)
+## Registro de Usuário (cURL) /n
 POST http://localhost:8080/auth/register
  method: 'POST',
         headers: 

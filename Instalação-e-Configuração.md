@@ -32,7 +32,6 @@ Acesse a aplicação:
 
 ## URL padrão: http://localhost:8080
 
-Configuração de Ambiente
 ## Banco de Dados:
 Crie o banco com o nome especificado no application.properties.
 Execute as migrações automaticamente configuradas pelo Spring Data.

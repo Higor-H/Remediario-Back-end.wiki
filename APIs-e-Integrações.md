@@ -1,18 +1,18 @@
-**### Lista de Endpoints e Exemplos de Uso:**
+# ** Lista de Endpoints e Exemplos de Uso:**
 
 ## Registro de Usuário (cURL)
-# POST http://localhost:8080/auth/register
-#  method: 'POST',
-#         headers: 
-#           {
-#             'Content-Type': 'application/json',
-#           },
-#         body:
-#           {
-#             "email": "user@email.com", 
-#             "password": "Senha@123", 
-#             "name": "Usuário"
-#           } 
+# # # POST http://localhost:8080/auth/register
+# # #  method: 'POST',
+# # #         headers: 
+# # #           {
+# # #             'Content-Type': 'application/json',
+# # #           },
+# # #         body:
+# # #           {
+# # #             "email": "user@email.com", 
+# # #             "password": "Senha@123", 
+# # #             "name": "Usuário"
+# # #           } 
 
 ## Login de Usuário (cURL)
 # POST http://localhost:8080/auth/login

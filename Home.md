@@ -35,4 +35,5 @@ O projeto passou por todas as fases do ciclo de desenvolvimento de software.
 - Higor Milani - :link: Linkdin: [Higor Milani](https://www.linkedin.com/in/higor-milani/), :link: GitHub: [Higor-H](https://github.com/Higor-H), Site pessoal: [Portfolio](https://higor-milani.dev/)
 - Jean Folle Vanz - :link: Linkdin: [Jean Folle Vanz](https://www.linkedin.com/in/jeanfvanz/), :link: GitHub: [jeanvanz](https://github.com/jeanvanz), Site pessoal: [Portfolio](https://jeanvanz.github.io)
 - Enzo Gambatto Almeida - :link: Linkdin: [](), :link: GitHub: [Enzo Gambatto Almeida](https://github.com/EnzoSally)
+- Maria Chehade - :link: Linkdin: [Maria Chehade](https://www.linkedin.com/in/mariajchehade/), :link: GitHub: [MariaChehade](https://github.com/MariaChehade)
 
